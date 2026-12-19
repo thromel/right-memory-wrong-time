@@ -1,0 +1,7 @@
+interface,task,original,original_influence,edited,edited_influence,omitted
+Scoped Memory,conflict,19,19,1,1,0
+Scoped Memory,later,10,10,1,1,9
+Scoped Memory,should_apply,15,14,1,1,4
+Memory List,conflict,20,19,0,0,0
+Memory List,later,9,7,6,3,5
+Memory List,should_apply,5,4,7,7,8

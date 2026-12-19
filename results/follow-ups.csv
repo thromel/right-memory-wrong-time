@@ -1,0 +1,7 @@
+interface,action,both,later_only,should_apply_only,neither
+Scoped Memory,Saved a rule,6,1,0,0
+Scoped Memory,Deleted the memory,0,2,0,0
+Scoped Memory,No lasting change,0,0,9,2
+Memory List,Edited the memory,3,0,2,1
+Memory List,Deleted the memory,0,5,0,0
+Memory List,No lasting change,1,1,5,2

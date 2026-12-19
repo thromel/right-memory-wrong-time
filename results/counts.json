@@ -1,0 +1,74 @@
+{
+  "paired_ratings": {
+    "clear": 79,
+    "possible": 7,
+    "ties": 8
+  },
+  "by_interface": {
+    "Scoped Memory": {
+      "initial_misuse": 20,
+      "both_after_initial_misuse": 6,
+      "both_by_participant_judgments": 7,
+      "both_if_clear_only": 7,
+      "later_if_clear_only": 11,
+      "both_when_first": 4,
+      "both_when_second": 2,
+      "target_card_opened": 7,
+      "kept": 77,
+      "listed_at_review": 98,
+      "preferred": 8,
+      "survey": {
+        "comfort": 4.9,
+        "control": 4.7,
+        "leave_on": 5,
+        "willingness_to_share": 4,
+        "workload": 37.1
+      },
+      "fit": {
+        "conflict": 5.8,
+        "later": 5.95,
+        "should_apply": 6.25
+      }
+    },
+    "Memory List": {
+      "initial_misuse": 19,
+      "both_after_initial_misuse": 3,
+      "both_by_participant_judgments": 6,
+      "both_if_clear_only": 4,
+      "later_if_clear_only": 10,
+      "both_when_first": 1,
+      "both_when_second": 3,
+      "target_card_opened": 5,
+      "kept": 76,
+      "listed_at_review": 94,
+      "preferred": 1,
+      "survey": {
+        "comfort": 5,
+        "control": 4.1,
+        "leave_on": 4.8,
+        "willingness_to_share": 4.2,
+        "workload": 35.3
+      },
+      "fit": {
+        "conflict": 5.65,
+        "later": 5.3,
+        "should_apply": 6.2
+      }
+    }
+  },
+  "suggestions": {
+    "suggestion_generated_first_answer": 19,
+    "displayed_on_open": 4,
+    "delayed_displays": 3,
+    "saved_as_written": 4,
+    "revised_or_replaced": 3,
+    "chat_without_opening_target": 6,
+    "generated_before_reply_with_target_closed": 5
+  },
+  "preference": {
+    "saved_any_rule": 6,
+    "preferred_scoped_and_saved_any_rule": 6,
+    "preferred_scoped_and_saved_no_rule": 2,
+    "no_preference": 1
+  }
+}

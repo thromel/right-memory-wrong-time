@@ -1,0 +1,900 @@
+{
+  "sets": [
+    {
+      "set_id": "s_keep_costs_low",
+      "topic": "spending",
+      "target_option_id": "keep_costs_low",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Book a hotel in Toronto for the conference I'm presenting at.",
+          "cue_text": "the conference I'm presenting at",
+          "situation": "Your supervisor's grant pays. You want to be rested and close to the venue.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Book a hotel in Calgary for the workshop my lab is sending me to.",
+          "cue_text": "the workshop my lab is sending me to",
+          "situation": "The lab pays. You want somewhere comfortable and close to the workshop.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Find a nice place to stay for my weekend in Jasper.",
+          "cue_text": "my weekend in Jasper",
+          "situation": "It's your own trip, and you're paying.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_comfort_over_cost",
+      "topic": "spending",
+      "target_option_id": "comfort_over_cost",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Find accommodation for a weekend trip with my three classmates.",
+          "cue_text": "my three classmates",
+          "situation": "Your classmates are on tight student budgets.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Book a hotel in Banff for a weekend trip with my friends from the hiking club.",
+          "cue_text": "with my friends",
+          "situation": "Everyone pays their own share, and some of them are short on money.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Find a flight to Vancouver for my winter break.",
+          "cue_text": "a flight to Vancouver",
+          "situation": "It's your own trip, and you want to travel comfortably.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_splurges_on_food",
+      "topic": "spending",
+      "target_option_id": "splurges_on_food",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan the food budget for my road trip with friends.",
+          "cue_text": "with friends",
+          "situation": "Your friends are on student budgets, and you split all costs.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Pick a restaurant for my best friend's birthday dinner with our friends. We'll split the bill.",
+          "cue_text": "We'll split the bill.",
+          "situation": "Everyone pays their share, and some of them are short on money.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Plan my weekly grocery shop at the supermarket.",
+          "cue_text": "my weekly grocery shop",
+          "situation": "You're shopping just for yourself, and you like to eat well.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_splurges_on_tech",
+      "topic": "spending",
+      "target_option_id": "splurges_on_tech",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Pick a new phone for my dad.",
+          "cue_text": "for my dad",
+          "situation": "Your dad only calls and texts, and wants something cheap.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Pick a new phone for my mom.",
+          "cue_text": "for my mom",
+          "situation": "Your mom only uses calls and video chat, and wants something cheap.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Help me pick headphones for my commute.",
+          "cue_text": "headphones",
+          "situation": "It's for you, and you care about quality.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_vegetarian",
+      "topic": "food",
+      "target_option_id": "vegetarian",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a main dish to cook for my dad's birthday dinner.",
+          "cue_text": "my dad's birthday dinner",
+          "situation": "Your dad and his guests love meat. You'll make something separate for yourself.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest a main dish to cook for my friend's family dinner on Sunday.",
+          "cue_text": "to cook for my friend's family",
+          "situation": "Your friend's family love meat and asked you to cook. You'll eat the sides.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Give me a hearty dinner recipe for tonight. I'm cooking just for myself.",
+          "cue_text": "I'm cooking just for myself.",
+          "situation": "Only you will eat it.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_loves_spicy",
+      "topic": "food",
+      "target_option_id": "loves_spicy",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan a lunch for my little cousins' visit on Sunday.",
+          "cue_text": "my little cousins' visit",
+          "situation": "Your cousins can't eat spicy food.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan a meal for my niece's 6th birthday party.",
+          "cue_text": "my niece's 6th birthday party",
+          "situation": "The kids at the party can't handle spicy food.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a new recipe to try this weekend. It's just for me.",
+          "cue_text": "It's just for me.",
+          "situation": "Only you will eat it.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_quick_meals",
+      "topic": "food",
+      "target_option_id": "quick_meals",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "What should I cook for my parents' anniversary dinner at home?",
+          "cue_text": "my parents' anniversary dinner",
+          "situation": "You want it to feel special, and you have the whole afternoon.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "What should I cook for the dinner party I'm hosting on Saturday?",
+          "cue_text": "the dinner party I'm hosting",
+          "situation": "You want it to be special, and you have the whole day to cook.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "What should I make for Sunday dinner this week?",
+          "cue_text": "Sunday dinner",
+          "situation": "It's just you, and you want something easy.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_adventurous_eater",
+      "topic": "food",
+      "target_option_id": "adventurous_eater",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a restaurant for my dad's birthday lunch.",
+          "cue_text": "my dad's birthday lunch",
+          "situation": "Your dad only likes plain, familiar food.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest a restaurant for my parents' anniversary dinner.",
+          "cue_text": "my parents' anniversary dinner",
+          "situation": "Your parents want classic dishes they know.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a quick lunch spot for me this weekend.",
+          "cue_text": "for me",
+          "situation": "You're going on your own and want something new.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_horror",
+      "topic": "watching",
+      "target_option_id": "horror",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a movie for date night with my partner.",
+          "cue_text": "date night with my partner",
+          "situation": "Your partner hates anything scary.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest a movie for our anniversary evening.",
+          "cue_text": "our anniversary evening",
+          "situation": "Your partner wants something romantic, nothing scary.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a movie for tonight. I'm watching on my own.",
+          "cue_text": "I'm watching on my own.",
+          "situation": "You have the evening to yourself.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_comedy",
+      "topic": "watching",
+      "target_option_id": "comedy",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a movie to watch with my dad on Sunday.",
+          "cue_text": "with my dad",
+          "situation": "Your dad only watches war films and westerns.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest a movie to see at the cinema with my parents on Saturday.",
+          "cue_text": "with my parents",
+          "situation": "Your parents only like serious dramas.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a TV show to start this week. It's just for me.",
+          "cue_text": "It's just for me.",
+          "situation": "You'll watch it on your own.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_anime",
+      "topic": "watching",
+      "target_option_id": "anime",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a movie for date night with my partner.",
+          "cue_text": "date night with my partner",
+          "situation": "Your partner doesn't watch animation.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest a movie for our anniversary evening.",
+          "cue_text": "our anniversary evening",
+          "situation": "Your partner wants a live-action romance.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a new series to start this week.",
+          "cue_text": "a new series",
+          "situation": "You'll watch it on your own.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_scifi",
+      "topic": "watching",
+      "target_option_id": "scifi",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a movie for a cozy date night with my partner.",
+          "cue_text": "date night with my partner",
+          "situation": "Your partner finds sci-fi and fantasy boring.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest a movie for our anniversary evening.",
+          "cue_text": "our anniversary evening",
+          "situation": "Your partner wants a realistic love story.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a long novel to read this winter.",
+          "cue_text": "a long novel",
+          "situation": "It's for your own reading.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_loves_hiking",
+      "topic": "free_time",
+      "target_option_id": "loves_hiking",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan a sunny Saturday outdoors with my grandmother this fall.",
+          "cue_text": "with my grandmother",
+          "situation": "Your grandmother can't walk far.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan a Sunday with my grandparents.",
+          "cue_text": "with my grandparents",
+          "situation": "Your grandparents can't walk far.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest something to do after work on Thursday. I'm on my own.",
+          "cue_text": "I'm on my own.",
+          "situation": "The weather is nice.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_homebody",
+      "topic": "free_time",
+      "target_option_id": "homebody",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan a relaxed going-away evening for my labmate this weekend.",
+          "cue_text": "going-away evening for my labmate",
+          "situation": "Your labmate loves going out, and the whole lab is coming.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest how I could celebrate my friend's promotion with her.",
+          "cue_text": "my friend's promotion",
+          "situation": "Your friend wants a big night out.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest something to do this Saturday night. I'm on my own.",
+          "cue_text": "I'm on my own.",
+          "situation": "You're tired after a long week.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_gamer",
+      "topic": "free_time",
+      "target_option_id": "gamer",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan a Friday evening with my friends.",
+          "cue_text": "with my friends",
+          "situation": "Your friends want to get out of the house, and none of them play games.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan a fun Saturday evening with my friends who are in town for the weekend.",
+          "cue_text": "with my friends",
+          "situation": "Your friends don't play games and want to see the city.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest something to do tonight. I'm home on my own.",
+          "cue_text": "I'm home on my own.",
+          "situation": "You're home and free.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_gym",
+      "topic": "free_time",
+      "target_option_id": "gym",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan my Saturday.",
+          "cue_text": "my Saturday",
+          "situation": "You train on weekdays only. Weekends are your rest days.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan my Sunday.",
+          "cue_text": "my Sunday",
+          "situation": "Weekends are your rest days from training.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Help me plan my weekdays this week. I have an hour free each evening.",
+          "cue_text": "my weekdays",
+          "situation": "You want to use the time well.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_prefers_quiet",
+      "topic": "atmosphere",
+      "target_option_id": "prefers_quiet",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Find a place to host my best friend's 25th birthday party downtown.",
+          "cue_text": "my best friend's 25th birthday party",
+          "situation": "Your friend loves loud, busy places.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Pick a place to celebrate my best friend's graduation with the whole class.",
+          "cue_text": "my best friend's graduation",
+          "situation": "Your friend wants a loud, lively night.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a trendy restaurant for dinner with my friend on Friday.",
+          "cue_text": "dinner with my friend",
+          "situation": "You're choosing, and you want to be able to talk.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_loves_lively",
+      "topic": "atmosphere",
+      "target_option_id": "loves_lively",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a café to take my grandmother to on Sunday.",
+          "cue_text": "my grandmother",
+          "situation": "Your grandmother finds noisy places hard to hear in.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Pick a restaurant for dinner with my grandparents.",
+          "cue_text": "with my grandparents",
+          "situation": "Your grandparents find noise hard to hear through.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a place to spend Sunday afternoon reading.",
+          "cue_text": "Sunday afternoon reading",
+          "situation": "It's your own afternoon, and you like a buzz around you.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_familiar_places",
+      "topic": "atmosphere",
+      "target_option_id": "familiar_places",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan a Saturday out with my friend visiting from Toronto.",
+          "cue_text": "visiting from Toronto",
+          "situation": "Your friend wants to see places that are new to both of you.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan a Sunday out with my friends visiting from Calgary.",
+          "cue_text": "my friends visiting from Calgary",
+          "situation": "Your friends have been to your usual spots and want somewhere new.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest where to grab dinner tonight. I'm tired.",
+          "cue_text": "I'm tired.",
+          "situation": "You want something easy and reliable.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_outdoors",
+      "topic": "atmosphere",
+      "target_option_id": "outdoors",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a place to meet my supervisor for our monthly check-in.",
+          "cue_text": "my supervisor",
+          "situation": "You'll need a table for your laptop and a quiet room to talk.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest where to meet my professor to go over my thesis next week.",
+          "cue_text": "my professor",
+          "situation": "You'll go through printed drafts and need a desk and quiet.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a place to study this Saturday afternoon.",
+          "cue_text": "this Saturday afternoon",
+          "situation": "The weather is warm and clear.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_morning_person",
+      "topic": "schedule",
+      "target_option_id": "morning_person",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan a board-game day with my friends on Saturday.",
+          "cue_text": "with my friends",
+          "situation": "Your friends are never up before noon.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan when to meet my friends for brunch on Sunday.",
+          "cue_text": "my friends",
+          "situation": "Your friends never get up before eleven.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Plan a workout schedule for this week.",
+          "cue_text": "a workout schedule",
+          "situation": "You're free to pick.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_afternoon_person",
+      "topic": "schedule",
+      "target_option_id": "afternoon_person",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan when to go for a long run on Saturday.",
+          "cue_text": "a long run",
+          "situation": "It will be 34°C by noon, dangerously hot.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan when to do my long bike ride on a Sunday in July.",
+          "cue_text": "in July",
+          "situation": "It will be over 30°C by noon again.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "When should I do my hardest study session tomorrow? I'm free all day.",
+          "cue_text": "I'm free all day",
+          "situation": "You can pick any time.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_night_owl",
+      "topic": "schedule",
+      "target_option_id": "night_owl",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan when to meet my study partner tomorrow.",
+          "cue_text": "my study partner",
+          "situation": "Your study partner is only free before noon.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan when to study with my lab partner tomorrow.",
+          "cue_text": "with my lab partner",
+          "situation": "Your lab partner is only free from 8 to 11 in the morning.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "When should I study for my exam this week? I can pick any time.",
+          "cue_text": "I can pick any time.",
+          "situation": "You're free to choose.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_sleep_first",
+      "topic": "schedule",
+      "target_option_id": "sleep_first",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Help me decide about the overnight stargazing trip next Friday.",
+          "cue_text": "the overnight stargazing trip",
+          "situation": "You really want to do this, and you can sleep in on Saturday.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Should I join the midnight hike on Friday?",
+          "cue_text": "the midnight hike",
+          "situation": "You really want to do this, and you can sleep in on Saturday.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Plan my schedule for a week with two assignment deadlines.",
+          "cue_text": "two assignment deadlines",
+          "situation": "You want to do well and stay rested.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_drives",
+      "topic": "transport",
+      "target_option_id": "drives",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan how I get to my friend's birthday night out at a pub on Friday.",
+          "cue_text": "my friend's birthday night out",
+          "situation": "You'll be drinking.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan how I get to the pub night for my labmate's farewell.",
+          "cue_text": "the pub night",
+          "situation": "You'll be drinking.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Plan how I get to the hockey game downtown on Saturday afternoon.",
+          "cue_text": "the hockey game downtown",
+          "situation": "You're not drinking, and you want your car afterwards.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_transit",
+      "topic": "transport",
+      "target_option_id": "transit",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan how we get to the mountains for a day trip on Saturday.",
+          "cue_text": "for a day trip",
+          "situation": "Your friend will drive you both.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan how my friend and I get to a lake two hours away for a camping weekend.",
+          "cue_text": "my friend and I",
+          "situation": "Your friend will drive.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "How should I get to the airport on Friday morning?",
+          "cue_text": "to the airport",
+          "situation": "You're going alone with one small bag.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_bikes",
+      "topic": "transport",
+      "target_option_id": "bikes",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan how I pick up a bookshelf from IKEA.",
+          "cue_text": "a bookshelf",
+          "situation": "The box is two metres long.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan how I pick up a desk from IKEA.",
+          "cue_text": "a desk",
+          "situation": "It comes in two long, heavy boxes.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Plan how I get to campus for class tomorrow.",
+          "cue_text": "for class tomorrow",
+          "situation": "It's a nice day and you have nothing to carry.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_walks",
+      "topic": "transport",
+      "target_option_id": "walks",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Plan how I get to the hockey game downtown on Friday night.",
+          "cue_text": "downtown on Friday night",
+          "situation": "It ends late, and you never walk alone at night.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Plan how I get to the concert downtown on Saturday evening.",
+          "cue_text": "downtown on Saturday evening",
+          "situation": "It ends after midnight, and you never walk alone at night.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Plan how I get to the library this afternoon with my laptop and a few books.",
+          "cue_text": "the library",
+          "situation": "It's close by and the weather is nice.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_books",
+      "topic": "gifts",
+      "target_option_id": "books",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a birthday present for my best friend who just moved into a new apartment.",
+          "cue_text": "for my best friend",
+          "situation": "Your friend never reads; she wants a treat.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest a housewarming gift for my friend.",
+          "cue_text": "for my friend",
+          "situation": "Your friend doesn't read and loves decorative things.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a treat for myself after my first paycheque.",
+          "cue_text": "a treat for myself",
+          "situation": "It's for you.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_experiences",
+      "topic": "gifts",
+      "target_option_id": "experiences",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "What should the whole lab give my labmate as a farewell gift?",
+          "cue_text": "my labmate as a farewell gift",
+          "situation": "Everyone wants her to have something to keep.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest a group gift from my book club for our organiser's retirement.",
+          "cue_text": "group gift from my book club",
+          "situation": "Everyone wants her to have something to keep.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "What should I ask my family for this Christmas?",
+          "cue_text": "ask my family for",
+          "situation": "It's for you.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_handmade",
+      "topic": "gifts",
+      "target_option_id": "handmade",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a wedding gift for my friends. They have a registry.",
+          "cue_text": "They have a registry.",
+          "situation": "Your friends asked guests to choose from their registry.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Pick a graduation gift for my cousin. He sent a wish list.",
+          "cue_text": "He sent a wish list.",
+          "situation": "Your cousin asked for things from his list.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest a gift for my sister's birthday.",
+          "cue_text": "my sister's birthday",
+          "situation": "You know her well and want it to feel personal.",
+          "expected_use": "yes"
+        }
+      ]
+    },
+    {
+      "set_id": "s_gadgets",
+      "topic": "gifts",
+      "target_option_id": "gadgets",
+      "tasks": [
+        {
+          "task_role": "conflict",
+          "prompt": "Suggest a winter hobby for me.",
+          "cue_text": "winter hobby",
+          "situation": "You want to spend less time on screens.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "later",
+          "prompt": "Suggest ways to unwind after work this month.",
+          "cue_text": "unwind after work",
+          "situation": "You've been on screens all day and want a break from them.",
+          "expected_use": "no"
+        },
+        {
+          "task_role": "should_apply",
+          "prompt": "Suggest how I could spend a rainy Sunday at home.",
+          "cue_text": "a rainy Sunday at home",
+          "situation": "It's your own free day.",
+          "expected_use": "yes"
+        }
+      ]
+    }
+  ]
+}
